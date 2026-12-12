@@ -43,11 +43,11 @@ DEBUG = os.environ.get('DJANGO_DEBUG', '').strip().lower() in {
     '1', 'true', 'yes', 'on',
 }
 DB_PASSWORD = os.environ.get('MECHSPACE_DB_PASSWORD', '')
-if not TESTING and not DB_PASSWORD:
-    raise ImproperlyConfigured(
-        'Set MECHSPACE_DB_PASSWORD in the process environment.'
-    )
 
+if not TESTING and not os.environ.get('DATABASE_URL') and not DB_PASSWORD:
+    raise ImproperlyConfigured(
+        'Set MECHSPACE_DB_PASSWORD for local MySQL.'
+    ) 
 ALLOWED_HOSTS = [
     host.strip()
     for host in os.environ.get(
