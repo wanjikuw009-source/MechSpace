@@ -1,0 +1,18 @@
+{
+  "title": "MechSpace Demonstration Grooved Pulley",
+  "description": "An original educational demonstration of a bored, twin V-groove pulley for illustrating belt-drive geometry. Not a production-ready engineering design.",
+  "category": "machine_design",
+  "categoryLabel": "Machine Design",
+  "file_format": "STL",
+  "units": "mm",
+  "main_geometric_parameters": {
+    "Outside diameter": "80 mm",
+    "Axial width": "36 mm",
+    "Bore diameter": "20 mm",
+    "Grooves": "2 V-grooves, 8 mm axial width and 4 mm radial depth",
+    "Groove root diameter": "72 mm",
+    "Axis": "Y"
+  },
+  "educational_disclaimer": "Educational demonstration only. This is not a production-ready engineering design. Validate all dimensions, materials, tolerances, loads, and manufacturing requirements before real-world use.",
+  "attribution": "Original MechSpace demonstration design; generated for the MechSpace CAD Model Library."
+}

@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  --app-background: #0d1117;
+  --app-sidebar: #010409;
+  --app-surface: #161b22;
+  --app-surface-raised: #21262d;
+  --app-text: #f0f6fc;
+  --app-text-secondary: #8b949e;
+  --app-accent: #2563eb;
+  --app-accent-hover: #58a6ff;
+  --app-border: #30363d;
+  --app-success: #3fb950;
+  --app-warning: #d29922;
+  --app-error: #f85149;
+  --app-shadow: 0 14px 34px rgb(1 4 9 / 40%);
+
+  font-family: Inter, 'Segoe UI', Roboto, sans-serif;
+  color: var(--app-text);
+  background: var(--app-background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--app-background);
+  color: var(--app-text);
+  font-family: Inter, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+  text-align: left;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+a {
+  color: var(--app-accent-hover);
+}
+
+:focus-visible {
+  outline: 2px solid var(--app-accent-hover);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--app-text);
+  background: var(--app-accent);
+}

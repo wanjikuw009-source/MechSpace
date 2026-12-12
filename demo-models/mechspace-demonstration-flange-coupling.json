@@ -1,0 +1,22 @@
+{
+  "title": "MechSpace Demonstration Flange Coupling",
+  "description": "An original educational demonstration of two flanged hubs joined by four aligned bolt holes, with a continuous central bore. Not a production-ready engineering design.",
+  "category": "machine_design",
+  "categoryLabel": "Machine Design",
+  "file_format": "STL",
+  "units": "mm",
+  "main_geometric_parameters": {
+    "Flange outside diameter": "90 mm",
+    "Coupling overall length": "56 mm",
+    "Shaft bore diameter": "16 mm",
+    "Bolt circle diameter": "67 mm",
+    "Fastener holes": "4 holes, 7.2 mm diameter",
+    "Hub outside diameter": "24.8 mm",
+    "Axis": "Z",
+    "Hub length": "20 mm each",
+    "Flange thickness": "8 mm each",
+    "Mating flange separation": "0 mm"
+  },
+  "educational_disclaimer": "Educational demonstration only. This is not a production-ready engineering design. Validate all dimensions, materials, tolerances, loads, and manufacturing requirements before real-world use.",
+  "attribution": "Original MechSpace demonstration design; generated for the MechSpace CAD Model Library."
+}

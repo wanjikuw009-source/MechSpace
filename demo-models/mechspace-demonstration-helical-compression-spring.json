@@ -1,0 +1,19 @@
+{
+  "title": "MechSpace Demonstration Helical Compression Spring",
+  "description": "An original educational demonstration of a cylindrical helical compression spring with capped wire ends. Not a production-ready engineering design; no load rating or fatigue performance is implied.",
+  "category": "mechanical_design",
+  "categoryLabel": "Mechanical Design",
+  "file_format": "STL",
+  "units": "mm",
+  "main_geometric_parameters": {
+    "Mean coil diameter": "30 mm",
+    "Wire diameter": "5 mm",
+    "Number of active turns shown": "8",
+    "Coil pitch": "7.5 mm",
+    "Axis": "Z",
+    "Centerline axial span": "60 mm",
+    "Approximate overall envelope length": "65 mm"
+  },
+  "educational_disclaimer": "Educational demonstration only. This is not a production-ready engineering design. Validate all dimensions, materials, tolerances, loads, and manufacturing requirements before real-world use.",
+  "attribution": "Original MechSpace demonstration design; generated for the MechSpace CAD Model Library."
+}

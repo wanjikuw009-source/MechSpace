@@ -1,0 +1,256 @@
+.cad-viewer-panel {
+  overflow: hidden;
+  margin: 26px 0;
+  border: 1px solid #d5dfe6;
+  background: #eaf0f3;
+  box-shadow: 0 12px 32px rgb(23 47 67 / 6%);
+}
+
+.cad-viewer-toolbar {
+  display: flex;
+  min-height: 76px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 14px 19px;
+  border-bottom: 1px solid #d4dee5;
+  background: #fff;
+}
+
+.cad-viewer-eyebrow {
+  margin: 0 0 5px;
+  color: #4380a5;
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.cad-viewer-toolbar h2 {
+  margin: 0;
+  color: #1d384e;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.cad-viewer-reset {
+  display: inline-flex;
+  min-height: 37px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border: 1px solid #cbd9e2;
+  border-radius: 2px;
+  background: #fff;
+  color: #2e5e7d;
+  cursor: pointer;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  transition: background 140ms ease, border-color 140ms ease;
+}
+
+.cad-viewer-reset:hover {
+  border-color: #83aec8;
+  background: #f5f9fb;
+}
+
+.cad-viewer-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(310px, 51vw, 560px);
+  overflow: hidden;
+  background:
+    linear-gradient(rgb(54 105 141 / 3%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(54 105 141 / 3%) 1px, transparent 1px),
+    #edf1f4;
+  background-size: 24px 24px;
+}
+
+.cad-viewer-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.cad-viewer-message {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px;
+  color: #526a7c;
+  text-align: center;
+}
+
+.cad-viewer-message > strong {
+  color: #28465c;
+  font-size: 12px;
+}
+
+.cad-viewer-message > p {
+  max-width: 440px;
+  margin: 0;
+  color: #647a8b;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.cad-viewer-file-mark {
+  display: grid;
+  min-width: 74px;
+  min-height: 74px;
+  place-items: center;
+  padding: 12px;
+  border: 1px solid #cddbe3;
+  background: rgb(255 255 255 / 68%);
+  color: #326e94;
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.cad-viewer-spinner {
+  width: 27px;
+  height: 27px;
+  border: 2px solid #d3dfe6;
+  border-top-color: #2a7ba9;
+  border-radius: 50%;
+  animation: cad-viewer-spin 720ms linear infinite;
+}
+
+@keyframes cad-viewer-spin {
+  to { transform: rotate(360deg); }
+}
+
+.cad-viewer-progress {
+  width: min(280px, 75%);
+  height: 4px;
+  overflow: hidden;
+  margin-top: 5px;
+  background: #d7e1e7;
+}
+
+.cad-viewer-progress > span {
+  display: block;
+  height: 100%;
+  background: #347fa8;
+  transition: width 120ms linear;
+}
+
+.cad-viewer-message-error {
+  color: #8d4a44;
+}
+
+.cad-viewer-message-error > strong {
+  color: #843e39;
+}
+
+.cad-viewer-hint {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+  pointer-events: none;
+}
+
+.cad-viewer-hint span {
+  padding: 7px 9px;
+  border: 1px solid rgb(197 209 218 / 90%);
+  background: rgb(255 255 255 / 83%);
+  color: #536b7d;
+  font-size: 8px;
+  font-weight: 650;
+  backdrop-filter: blur(4px);
+}
+
+.cad-viewer-performance-note {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  max-width: calc(100% - 24px);
+  margin: 0;
+  padding: 7px 9px;
+  border: 1px solid #dfd6c6;
+  background: rgb(255 252 245 / 92%);
+  color: #82683d;
+  font-size: 9px;
+}
+
+.cad-viewer-unavailable {
+  display: flex;
+  min-height: 125px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  margin: 26px 0;
+  padding: 20px 23px;
+  border: 1px solid #d9e3e9;
+  background:
+    linear-gradient(100deg, #fff, #f3f7f9);
+}
+
+.cad-viewer-unavailable strong {
+  color: #294b63;
+  font-size: 12px;
+}
+
+.cad-viewer-unavailable p {
+  max-width: 620px;
+  margin: 0;
+  color: #667b8b;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.cad-viewer-loading {
+  display: grid;
+  min-height: 110px;
+  place-items: center;
+  color: #5e7486;
+  font-size: 11px;
+}
+
+@media (max-width: 560px) {
+  .cad-viewer-toolbar {
+    min-height: 68px;
+    padding: 12px 13px;
+  }
+
+  .cad-viewer-stage {
+    height: min(112vw, 430px);
+    min-height: 280px;
+  }
+
+  .cad-viewer-hint {
+    right: 7px;
+    bottom: 7px;
+    left: 7px;
+    gap: 4px;
+  }
+
+  .cad-viewer-hint span {
+    padding: 6px 7px;
+    font-size: 7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cad-viewer-spinner {
+    animation-duration: 1.5s;
+  }
+
+  .cad-viewer-reset,
+  .cad-viewer-progress > span {
+    transition: none;
+  }
+}

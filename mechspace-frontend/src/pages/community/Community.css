@@ -1,0 +1,1345 @@
+.public-site .engineering-community-page {
+  min-width: 0;
+  min-height: 60vh;
+  background: #f5f8fb;
+  color: #172a3d;
+}
+
+.engineering-community-page * {
+  box-sizing: border-box;
+}
+
+.public-site .engineering-community-page .community-shell {
+  width: min(1180px, calc(100% - 48px));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.engineering-community-page .community-subnav {
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 4vw, 48px);
+  overflow-x: auto;
+  padding: 0 24px;
+  border-bottom: 1px solid #e1e9ef;
+  background: #fff;
+  scrollbar-width: thin;
+}
+
+.engineering-community-page .community-subnav a {
+  position: relative;
+  display: inline-flex;
+  min-height: 52px;
+  flex: 0 0 auto;
+  align-items: center;
+  color: #4a5d70;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-subnav a:hover,
+.engineering-community-page .community-subnav a.is-current {
+  color: #176eaa;
+}
+
+.engineering-community-page .community-subnav a.is-current::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: #2583bd;
+  content: '';
+}
+
+.public-site .engineering-community-page .community-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(42px, 6vw, 74px) 0;
+  background:
+    radial-gradient(ellipse at 87% 2%, rgb(206 226 240 / 56%), transparent 34%),
+    linear-gradient(112deg, #fff 0%, #fbfcfd 57%, #edf4f8 100%);
+}
+
+.community-hero::after {
+  position: absolute;
+  right: -80px;
+  bottom: -180px;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgb(42 131 199 / 15%);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 34px rgb(42 131 199 / 4%),
+    0 0 0 68px rgb(42 131 199 / 2%);
+  content: '';
+  pointer-events: none;
+}
+
+.community-hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 0.62fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.engineering-community-page .community-hero h1 {
+  max-width: 820px;
+  margin: 9px 0 13px;
+  color: #102a43;
+  font-size: clamp(32px, 5vw, 54px);
+  font-weight: 720;
+  letter-spacing: -0.045em;
+  line-height: 1.06;
+}
+
+.engineering-community-page .community-hero-inner > div:first-child > p:last-child {
+  max-width: 760px;
+  margin: 0;
+  color: #566a7e;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.engineering-community-page .community-eyebrow {
+  margin: 0 0 8px;
+  color: #1777b7;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.17em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.community-hero-aside {
+  min-width: 0;
+}
+
+.engineering-community-page .community-hero-note {
+  position: relative;
+  overflow: hidden;
+  padding: 24px 25px;
+  border: 1px solid #dfe8ef;
+  border-radius: 5px;
+  background: rgb(255 255 255 / 84%);
+  box-shadow: 0 16px 38px rgb(22 51 77 / 7%);
+}
+
+.engineering-community-page .community-hero-note > span {
+  display: block;
+  margin-bottom: 13px;
+  color: #2579ad;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.engineering-community-page .community-hero-note strong {
+  display: block;
+  color: #153653;
+  font-size: 18px;
+  line-height: 1.42;
+}
+
+.engineering-community-page .community-hero-note p {
+  margin: 12px 0 0;
+  color: #657587;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.engineering-community-page .community-content {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 42px 0 76px;
+}
+
+.engineering-community-page .community-heading-row,
+.engineering-community-page .community-create-heading,
+.engineering-community-page .community-side-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.engineering-community-page .community-heading-row {
+  margin-bottom: 22px;
+}
+
+.engineering-community-page .community-heading-row h2,
+.engineering-community-page .community-create-heading h2 {
+  margin: 0;
+  color: #15324c;
+  font-size: clamp(21px, 3vw, 29px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.engineering-community-page .community-heading-row p:not(.community-eyebrow) {
+  max-width: 690px;
+  margin: 7px 0 0;
+  color: #687a8b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.engineering-community-page .community-result-count {
+  color: #778798;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.engineering-community-page .community-button {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 15px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.engineering-community-page .community-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+}
+
+.engineering-community-page .community-button-primary {
+  border-color: #176eaa;
+  background: #176eaa;
+  color: #fff;
+}
+
+.engineering-community-page .community-button-primary:hover:not(:disabled) {
+  border-color: #115987;
+  background: #115987;
+  color: #fff;
+}
+
+.engineering-community-page .community-button-outline {
+  border-color: #b9c9d6;
+  background: #fff;
+  color: #1d4564;
+}
+
+.engineering-community-page .community-button-outline:hover:not(:disabled) {
+  border-color: #287eaf;
+  background: #f4f9fc;
+  color: #125986;
+}
+
+.engineering-community-page .community-button-danger {
+  border-color: #d7b8b8;
+  background: #fff;
+  color: #a53d3d;
+}
+
+.engineering-community-page .community-button-danger:hover {
+  border-color: #bb5757;
+  background: #fff8f8;
+}
+
+.engineering-community-page .community-text-button {
+  border: 0;
+  background: transparent;
+  color: #256d9b;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-text-button:hover {
+  color: #0c4e7a;
+  text-decoration: underline;
+}
+
+.engineering-community-page .community-danger-text {
+  color: #a34646;
+}
+
+.engineering-community-page .community-state {
+  display: flex;
+  min-height: 160px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 32px;
+  border: 1px solid #e0e8ee;
+  border-radius: 5px;
+  background: #fff;
+  color: #607387;
+  text-align: center;
+}
+
+.engineering-community-page .community-state h2,
+.engineering-community-page .community-state h3 {
+  margin: 0;
+  color: #193c58;
+  font-size: 20px;
+}
+
+.engineering-community-page .community-state p {
+  max-width: 560px;
+  margin: 0;
+  color: #6a7b8a;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.engineering-community-page .community-state-error {
+  border-color: #ead2d2;
+  background: #fffafa;
+  color: #944343;
+}
+
+.engineering-community-page .community-loader {
+  width: 23px;
+  height: 23px;
+  border: 2px solid #d3e2ec;
+  border-top-color: #1874ad;
+  border-radius: 50%;
+  animation: engineering-community-spin 700ms linear infinite;
+}
+
+@keyframes engineering-community-spin {
+  to { transform: rotate(360deg); }
+}
+
+.engineering-community-page .community-empty-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 50%;
+  background: #eaf3f8;
+  color: #267aaa;
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.engineering-community-page .community-form-error,
+.engineering-community-page .community-inline-error {
+  color: #a43838;
+  font-size: 12px;
+}
+
+.engineering-community-page .community-form-error {
+  padding: 12px 14px;
+  border: 1px solid #efd0d0;
+  border-radius: 4px;
+  background: #fff8f8;
+}
+
+.engineering-community-page .community-success {
+  padding: 11px 14px;
+  border: 1px solid #cde4d5;
+  border-radius: 4px;
+  background: #f2faf4;
+  color: #236343;
+  font-size: 12px;
+}
+
+.engineering-community-page .community-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 23px;
+}
+
+.engineering-community-page .community-shortcuts a {
+  display: inline-flex;
+  min-height: 37px;
+  align-items: center;
+  gap: 9px;
+  padding: 0 12px;
+  border: 1px solid #dce6ed;
+  border-radius: 4px;
+  background: #fff;
+  color: #35617e;
+  font-size: 11px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-shortcuts a:hover {
+  border-color: #8db4cc;
+  color: #126493;
+}
+
+.engineering-community-page .community-activity-list {
+  display: grid;
+  gap: 12px;
+}
+
+.engineering-community-page .community-activity-card {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 16px;
+  padding: 20px 22px;
+  border: 1px solid #e0e8ed;
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(16 42 67 / 3%);
+}
+
+.community-activity-mark {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e9f2f8;
+  color: #1e6f9c;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.engineering-community-page .community-activity-byline {
+  margin: 0 0 9px;
+  color: #6b7b89;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.engineering-community-page .community-activity-byline a,
+.engineering-community-page .community-group-meta a,
+.engineering-community-page .community-tutorial-byline a,
+.engineering-community-page .community-tutorial-detail-byline a {
+  color: #176eaa;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-activity-byline a:hover,
+.engineering-community-page .community-group-meta a:hover,
+.engineering-community-page .community-tutorial-byline a:hover,
+.engineering-community-page .community-tutorial-detail-byline a:hover {
+  text-decoration: underline;
+}
+
+.engineering-community-page .community-activity-body h3 {
+  margin: 0;
+  color: #163853;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.engineering-community-page .community-activity-body h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-activity-body h3 a:hover {
+  color: #176eaa;
+}
+
+.engineering-community-page .community-activity-body > p:not(.community-activity-byline) {
+  margin: 8px 0 12px;
+  color: #5c6e7c;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.engineering-community-page .community-card-link {
+  color: #176eaa;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-card-link:hover {
+  text-decoration: underline;
+}
+
+.engineering-community-page .community-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 28px 0 0;
+  color: #687b8c;
+  font-size: 11px;
+}
+
+.engineering-community-page .community-pagination button {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid #d2dfe8;
+  border-radius: 4px;
+  background: #fff;
+  color: #285677;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+}
+
+.engineering-community-page .community-pagination button:disabled {
+  color: #a2afb9;
+  cursor: default;
+}
+
+.engineering-community-page .community-search-field {
+  display: flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border: 1px solid #cfdae3;
+  border-radius: 4px;
+  background: #fff;
+  color: #56809c;
+}
+
+.engineering-community-page .community-search-field input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #213c53;
+  font: inherit;
+  font-size: 13px;
+}
+
+.engineering-community-page .community-search-field:focus-within {
+  border-color: #3687b5;
+  box-shadow: 0 0 0 3px rgb(44 133 183 / 12%);
+}
+
+.engineering-community-page .community-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.engineering-community-page .community-engineer-grid,
+.engineering-community-page .community-group-grid,
+.engineering-community-page .community-tutorial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.engineering-community-page .community-engineer-card,
+.engineering-community-page .community-group-card,
+.engineering-community-page .community-tutorial-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #e0e8ed;
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 5px 16px rgb(18 43 63 / 3%);
+}
+
+.engineering-community-page .community-card-cover {
+  display: block;
+  width: 100%;
+  max-height: 170px;
+  aspect-ratio: 16 / 7;
+  border-radius: 3px;
+  background: #e9eff3;
+  object-fit: cover;
+}
+
+.engineering-community-page .community-detail-cover {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  margin: 18px 0;
+  border: 1px solid #dfe7ed;
+  border-radius: 5px;
+  background: #edf2f5;
+  object-fit: cover;
+}
+
+.engineering-community-page .community-engineer-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.community-engineer-avatar {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #c9dce8;
+  border-radius: 50%;
+  background: #eaf3f8;
+  color: #185675;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.engineering-community-page .community-engineer-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.engineering-community-page .community-engineer-copy h3,
+.engineering-community-page .community-group-card h3,
+.engineering-community-page .community-tutorial-card h3 {
+  margin: 0;
+  color: #173c58;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.engineering-community-page .community-engineer-copy h3 a,
+.engineering-community-page .community-group-card h3 a,
+.engineering-community-page .community-tutorial-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-engineer-copy h3 a:hover,
+.engineering-community-page .community-group-card h3 a:hover,
+.engineering-community-page .community-tutorial-card h3 a:hover {
+  color: #176eaa;
+}
+
+.engineering-community-page .community-engineer-copy p {
+  margin: 3px 0 6px;
+  color: #748392;
+  font-size: 10px;
+}
+
+.engineering-community-page .community-engineer-copy small {
+  display: block;
+  color: #546a7b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.engineering-community-page .community-inline-error {
+  display: block;
+  margin-top: 5px;
+}
+
+.engineering-community-page .community-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(190px, 0.35fr);
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.engineering-community-page .community-filters select,
+.engineering-community-page .community-form input,
+.engineering-community-page .community-form select,
+.engineering-community-page .community-form textarea,
+.engineering-community-page .community-report-form select,
+.engineering-community-page .community-report-form textarea,
+.engineering-community-page .community-invite-form input,
+.engineering-community-page .community-inline-edit input,
+.engineering-community-page .community-inline-edit textarea,
+.engineering-community-page .community-reply-form textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 11px;
+  border: 1px solid #cfdae3;
+  border-radius: 4px;
+  background: #fff;
+  color: #1c354b;
+  font: inherit;
+  font-size: 12px;
+}
+
+.engineering-community-page .community-form textarea,
+.engineering-community-page .community-report-form textarea,
+.engineering-community-page .community-inline-edit textarea,
+.engineering-community-page .community-reply-form textarea {
+  min-height: 84px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.engineering-community-page .community-form input:focus,
+.engineering-community-page .community-form select:focus,
+.engineering-community-page .community-form textarea:focus,
+.engineering-community-page .community-filters select:focus,
+.engineering-community-page .community-report-form select:focus,
+.engineering-community-page .community-report-form textarea:focus,
+.engineering-community-page .community-invite-form input:focus,
+.engineering-community-page .community-inline-edit input:focus,
+.engineering-community-page .community-inline-edit textarea:focus,
+.engineering-community-page .community-reply-form textarea:focus {
+  border-color: #3687b5;
+  outline: 0;
+  box-shadow: 0 0 0 3px rgb(44 133 183 / 12%);
+}
+
+.engineering-community-page .community-create-panel {
+  margin-bottom: 34px;
+  padding: 21px;
+  border: 1px solid #dce7ee;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.engineering-community-page .community-create-heading {
+  align-items: flex-start;
+}
+
+.engineering-community-page .community-signin-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.engineering-community-page .community-form {
+  display: grid;
+  gap: 15px;
+}
+
+.engineering-community-page .community-form label,
+.engineering-community-page .community-report-form label,
+.engineering-community-page .community-invite-form label,
+.engineering-community-page .community-reply-form label {
+  display: grid;
+  gap: 7px;
+  color: #314d64;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.engineering-community-page .community-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.engineering-community-page .community-field-note {
+  color: #80909e;
+  font-weight: 450;
+}
+
+.engineering-community-page .community-group-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.engineering-community-page .community-group-card > p,
+.engineering-community-page .community-tutorial-card > p {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  color: #5e7080;
+  font-size: 12px;
+  line-height: 1.65;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+.engineering-community-page .community-group-card-topline,
+.engineering-community-page .community-tutorial-card-topline,
+.engineering-community-page .community-group-meta,
+.engineering-community-page .community-tutorial-byline,
+.engineering-community-page .community-tutorial-footer,
+.engineering-community-page .community-group-actions,
+.engineering-community-page .community-group-toolbar,
+.engineering-community-page .community-discussion-heading,
+.engineering-community-page .community-contribution-actions,
+.engineering-community-page .community-inline-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.engineering-community-page .community-category {
+  display: inline-flex;
+  min-height: 24px;
+  align-items: center;
+  padding: 0 8px;
+  border-radius: 3px;
+  background: #eaf3f8;
+  color: #236589;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+
+.engineering-community-page .community-visibility,
+.engineering-community-page .community-draft-label,
+.engineering-community-page .community-pending-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 7px;
+  border-radius: 3px;
+  background: #f1f4f6;
+  color: #6a7a87;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.engineering-community-page .visibility-private,
+.engineering-community-page .community-pending-label {
+  background: #fff4e5;
+  color: #8c5a18;
+}
+
+.engineering-community-page .community-draft-label {
+  background: #fff4e5;
+  color: #8c5a18;
+}
+
+.engineering-community-page .community-group-meta {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  color: #758595;
+  font-size: 10px;
+}
+
+.engineering-community-page .community-group-actions {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+
+.engineering-community-page .community-group-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(250px, 0.8fr);
+  align-items: start;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.engineering-community-page .community-group-toolbar {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e0e7ec;
+}
+
+.engineering-community-page .community-group-sidebar {
+  display: grid;
+  gap: 16px;
+}
+
+.engineering-community-page .community-side-panel {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #e0e8ed;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.engineering-community-page .community-side-panel-heading {
+  margin-bottom: 12px;
+}
+
+.engineering-community-page .community-side-panel-heading h2 {
+  margin: 0;
+  color: #193c58;
+  font-size: 18px;
+}
+
+.engineering-community-page .community-side-panel-heading > span {
+  color: #718291;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.engineering-community-page .community-invite-form {
+  display: grid;
+  gap: 9px;
+  margin: 12px 0 17px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #edf1f4;
+}
+
+.engineering-community-page .community-member-list {
+  display: grid;
+  gap: 10px;
+}
+
+.engineering-community-page .community-member-row {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 9px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f0f3f5;
+}
+
+.engineering-community-page .community-member-row:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.engineering-community-page .community-member-row > div:first-child {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.engineering-community-page .community-member-row a {
+  overflow: hidden;
+  color: #245c7d;
+  font-size: 11px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.engineering-community-page .community-member-row small {
+  color: #82909b;
+  font-size: 9px;
+}
+
+.engineering-community-page .community-member-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.engineering-community-page .community-group-facts {
+  display: grid;
+  gap: 11px;
+  margin: 12px 0 0;
+}
+
+.engineering-community-page .community-group-facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 10px;
+}
+
+.engineering-community-page .community-group-facts dt {
+  color: #7a8995;
+}
+
+.engineering-community-page .community-group-facts dd {
+  margin: 0;
+  color: #38556c;
+  font-weight: 650;
+  text-align: right;
+}
+
+.engineering-community-page .community-new-discussion {
+  margin: 17px 0 20px;
+  padding: 17px;
+  border: 1px solid #dfe7ed;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.engineering-community-page .community-new-discussion h3 {
+  margin: 0;
+  color: #1c3e59;
+  font-size: 15px;
+}
+
+.engineering-community-page .community-discussion-list {
+  display: grid;
+  gap: 14px;
+}
+
+.engineering-community-page .community-discussion-card {
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid #e0e8ed;
+  border-radius: 5px;
+  background: #fff;
+  scroll-margin-top: 110px;
+}
+
+.engineering-community-page .community-discussion-heading {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  color: #71808e;
+  font-size: 10px;
+}
+
+.engineering-community-page .community-discussion-heading a {
+  color: #23668d;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-discussion-heading time {
+  margin-left: auto;
+}
+
+.engineering-community-page .community-discussion-card h3 {
+  margin: 9px 0 7px;
+  color: #193b56;
+  font-size: 16px;
+}
+
+.engineering-community-page .community-prose {
+  color: #42586b;
+  font-size: 12px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.engineering-community-page .community-discussion-card > .community-prose {
+  margin: 0;
+}
+
+.engineering-community-page .community-contribution-actions {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 11px;
+  border-top: 1px solid #eef2f4;
+}
+
+.engineering-community-page .community-replies {
+  display: grid;
+  gap: 11px;
+  margin-top: 15px;
+  padding: 14px 0 0 16px;
+  border-top: 1px solid #e9eef2;
+}
+
+.engineering-community-page .community-reply-card {
+  padding: 13px;
+  border-left: 2px solid #c8dce8;
+  background: #f8fafb;
+}
+
+.engineering-community-page .community-reply-card > .community-prose {
+  margin: 9px 0;
+}
+
+.engineering-community-page .community-reply-card .community-contribution-actions {
+  margin-top: 9px;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.engineering-community-page .community-reply-form {
+  display: grid;
+  gap: 9px;
+  margin-top: 4px;
+}
+
+.engineering-community-page .community-inline-edit {
+  display: grid;
+  gap: 9px;
+  width: 100%;
+  margin-top: 9px;
+}
+
+.engineering-community-page .community-inline-actions {
+  justify-content: flex-end;
+}
+
+.engineering-community-page .community-empty-note {
+  margin: 0;
+  color: #778795;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.engineering-community-page .community-report-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 14px;
+  border: 1px solid #e3e9ee;
+  border-radius: 4px;
+  background: #fafcfd;
+}
+
+.engineering-community-page .community-tutorial-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.engineering-community-page .community-tutorial-byline {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin-top: auto;
+  color: #7a8995;
+  font-size: 10px;
+}
+
+.engineering-community-page .community-tutorial-byline time {
+  margin-left: auto;
+}
+
+.engineering-community-page .community-tutorial-footer {
+  padding-top: 10px;
+  border-top: 1px solid #edf1f4;
+  color: #718190;
+  font-size: 10px;
+}
+
+.engineering-community-page .community-editor-shell {
+  max-width: 920px;
+}
+
+.engineering-community-page .community-tutorial-editor {
+  padding: 24px;
+  border: 1px solid #dfe7ed;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.engineering-community-page .community-tutorial-content-input {
+  min-height: 360px !important;
+  font-family: 'Segoe UI', sans-serif !important;
+}
+
+.engineering-community-page .community-form small {
+  color: #788897;
+  font-size: 10px;
+  font-weight: 450;
+}
+
+.engineering-community-page .community-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+.engineering-community-page .community-unread-summary {
+  margin: 5px 0 0;
+  color: #647d8e;
+  font-size: 11px;
+}
+
+.engineering-community-page .community-tutorial-detail {
+  max-width: 960px;
+}
+
+.engineering-community-page .community-tutorial-detail-byline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  padding: 0 0 18px;
+  border-bottom: 1px solid #e2e8ed;
+  color: #728291;
+  font-size: 11px;
+}
+
+.engineering-community-page .community-tutorial-prose {
+  margin: 25px 0;
+  padding: 28px;
+  border: 1px solid #e1e8ed;
+  border-radius: 5px;
+  background: #fff;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.engineering-community-page .community-draft-banner {
+  margin: 0 0 17px;
+  padding: 10px 13px;
+  border: 1px solid #efd7a7;
+  border-radius: 4px;
+  background: #fff9eb;
+  color: #835913;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.engineering-community-page .community-detail-backlinks {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid #e1e8ed;
+}
+
+.engineering-community-page .community-detail-backlinks a {
+  color: #246c97;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-notification-list {
+  display: grid;
+  gap: 8px;
+}
+
+.engineering-community-page .community-notification {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 18px;
+  border: 1px solid #e2e9ee;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.engineering-community-page .community-notification.is-unread {
+  border-left: 3px solid #2680b5;
+  background: #f7fbfd;
+}
+
+.community-notification-mark {
+  color: #8b9ba7;
+  font-size: 12px;
+}
+
+.community-notification.is-unread .community-notification-mark {
+  color: #2180b5;
+}
+
+.engineering-community-page .community-notification p {
+  margin: 0 0 5px;
+  color: #334e64;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.engineering-community-page .community-notification p a {
+  color: #176eaa;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.engineering-community-page .community-notification time {
+  color: #82909c;
+  font-size: 10px;
+}
+
+.engineering-community-page .community-notification-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.engineering-community-page .community-settings-form {
+  margin: 18px 0 26px;
+  padding: 20px;
+  border: 1px solid #dce6ec;
+  border-radius: 5px;
+  background: #fff;
+}
+
+@media (max-width: 850px) {
+  .community-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .community-hero-aside {
+    max-width: 560px;
+  }
+
+  .engineering-community-page .community-group-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .engineering-community-page .community-group-sidebar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .public-site .engineering-community-page .community-shell,
+  .engineering-community-page .community-content {
+    width: calc(100% - 32px);
+  }
+
+  .engineering-community-page .community-subnav {
+    justify-content: flex-start;
+    gap: 25px;
+    padding: 0 16px;
+  }
+
+  .public-site .engineering-community-page .community-hero {
+    padding: 40px 0;
+  }
+
+  .engineering-community-page .community-heading-row,
+  .engineering-community-page .community-create-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .engineering-community-page .community-heading-row {
+    gap: 13px;
+  }
+
+  .engineering-community-page .community-engineer-grid,
+  .engineering-community-page .community-group-grid,
+  .engineering-community-page .community-tutorial-grid,
+  .engineering-community-page .community-group-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .engineering-community-page .community-filters,
+  .engineering-community-page .community-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .engineering-community-page .community-engineer-card {
+    flex-wrap: wrap;
+  }
+
+  .engineering-community-page .community-signin-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .engineering-community-page .community-notification {
+    grid-template-columns: 18px minmax(0, 1fr);
+  }
+
+  .engineering-community-page .community-notification-actions {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .engineering-community-page .community-tutorial-editor,
+  .engineering-community-page .community-tutorial-prose {
+    padding: 17px;
+  }
+
+  .engineering-community-page .community-group-toolbar {
+    justify-content: flex-start;
+  }
+
+  .engineering-community-page .community-activity-card {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 11px;
+    padding: 15px;
+  }
+
+  .community-activity-mark {
+    width: 32px;
+    height: 32px;
+  }
+}

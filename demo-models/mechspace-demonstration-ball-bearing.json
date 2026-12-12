@@ -1,0 +1,19 @@
+{
+  "title": "MechSpace Demonstration Ball Bearing",
+  "description": "An original educational demonstration of a radial ball bearing with inner and outer raceways and ten separated rolling elements. Not a production-ready engineering design.",
+  "category": "machine_design",
+  "categoryLabel": "Machine Design",
+  "file_format": "STL",
+  "units": "mm",
+  "main_geometric_parameters": {
+    "Bore diameter": "30 mm",
+    "Outside diameter": "70 mm",
+    "Overall width": "18 mm",
+    "Rolling elements": "10 balls, 7.4 mm nominal diameter",
+    "Pitch circle diameter": "56 mm",
+    "Raceway cross-section radius": "4 mm",
+    "Axis": "Y"
+  },
+  "educational_disclaimer": "Educational demonstration only. This is not a production-ready engineering design. Validate all dimensions, materials, tolerances, loads, and manufacturing requirements before real-world use.",
+  "attribution": "Original MechSpace demonstration design; generated for the MechSpace CAD Model Library."
+}

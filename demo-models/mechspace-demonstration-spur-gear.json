@@ -1,0 +1,19 @@
+{
+  "title": "MechSpace Demonstration Spur Gear",
+  "description": "A spur gear transmits rotary motion and torque between parallel shafts through meshing straight teeth. This original model demonstrates the basic form and purpose of an external spur gear.",
+  "classification": "Educational demonstration model - not a production-ready engineering design.",
+  "source": "Original parametric geometry generated for MechSpace; no third-party CAD model was copied.",
+  "file": "mechspace-demonstration-spur-gear.stl",
+  "format": "Binary STL (millimetres; STL itself does not encode units)",
+  "geometry": {
+    "toothCount": 24,
+    "module_mm": 2.5,
+    "pressureAngle_degrees": 20,
+    "nominalPitchDiameter_mm": 60,
+    "nominalOutsideDiameter_mm": 65,
+    "nominalRootDiameter_mm": 53.75,
+    "throughBoreDiameter_mm": 12,
+    "overallFaceWidth_mm": 12,
+    "edgeChamfer_mm": 0.2
+  }
+}

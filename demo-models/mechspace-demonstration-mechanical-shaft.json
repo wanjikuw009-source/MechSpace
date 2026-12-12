@@ -1,0 +1,18 @@
+{
+  "title": "MechSpace Demonstration Mechanical Shaft",
+  "description": "An original educational demonstration of a stepped mechanical shaft with bearing journals, shoulders, retaining grooves, and an axial bore. Not a production-ready engineering design.",
+  "category": "machine_design",
+  "categoryLabel": "Machine Design",
+  "file_format": "STL",
+  "units": "mm",
+  "main_geometric_parameters": {
+    "Overall length": "100 mm",
+    "Main body diameter": "36 mm",
+    "End journal diameter": "20 mm",
+    "Axial bore diameter": "8 mm",
+    "Retaining grooves": "2 circumferential grooves, 1 mm wide, 1.6 mm deep",
+    "Axis": "Y"
+  },
+  "educational_disclaimer": "Educational demonstration only. This is not a production-ready engineering design. Validate all dimensions, materials, tolerances, loads, and manufacturing requirements before real-world use.",
+  "attribution": "Original MechSpace demonstration design; generated for the MechSpace CAD Model Library."
+}
