@@ -3,3 +3,6 @@ djangorestframework>=3.18,<4.0
 django-cors-headers>=4.9,<5.0
 PyMySQL>=1.2,<2.0
 python-dotenv>=1.1,<2.0
+gunicorn
+dj-database-url
+psycopg2-binary
