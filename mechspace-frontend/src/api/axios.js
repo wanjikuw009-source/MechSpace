@@ -1,7 +1,9 @@
 import axios from 'axios';
 
+const API_BASE_URL = import.meta.env.VITE_API_URL?.replace(/\/+$/, '') || '';
+
 const api = axios.create({
-  baseURL: '/api/',
+  baseURL: `${API_BASE_URL}/api/`,
   withCredentials: true,
   withXSRFToken: true,
   xsrfCookieName: 'csrftoken',
@@ -36,33 +38,28 @@ export async function loginUser(username, password) {
 
 export async function registerUser(registrationData) {
   const response = await api.post('register/', registrationData);
-
   return response.data;
 }
 
 // Logout
 export async function logoutUser() {
   const response = await api.post('logout/');
-
   return response.data;
 }
 
 // Check logged-in user
 export async function getCurrentUser() {
   const response = await api.get('user/');
-
   return response.data;
 }
 
 export async function getMyProfile() {
   const response = await api.get('profile/');
-
   return response.data;
 }
 
 export async function updateMyProfile(profileData) {
   const response = await api.patch('profile/', profileData);
-
   return response.data;
 }
 
@@ -70,7 +67,6 @@ export async function getPublicEngineerProfile(username) {
   const response = await api.get(
     `engineers/${encodeURIComponent(username)}/`
   );
-
   return response.data;
 }
 
@@ -320,7 +316,6 @@ export async function markAllCommunityNotificationsRead() {
 
 export async function getPublicProjects(params, signal) {
   const response = await api.get('explore/projects/', { params, signal });
-
   return response.data;
 }
 
@@ -329,7 +324,6 @@ export async function getPublicProject(projectId, signal) {
     `explore/projects/${encodeURIComponent(projectId)}/`,
     { signal }
   );
-
   return response.data;
 }
 
