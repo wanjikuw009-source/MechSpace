@@ -5,8 +5,15 @@ from django.contrib.auth.password_validation import validate_password
 from django.core.exceptions import ValidationError
 from django.db import IntegrityError, transaction
 from django.http import JsonResponse
-from django.views.decorators.csrf import csrf_protect, ensure_csrf_cookie
+
+from django.views.decorators.csrf import (
+    csrf_protect,
+    ensure_csrf_cookie,
+    get_token,
+)
+
 from django.views.decorators.http import require_POST
+
 from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 from rest_framework.throttling import ScopedRateThrottle
@@ -25,10 +32,12 @@ def _validate_user_field(field_name, value):
         return error.messages
     return []
 
-
 @ensure_csrf_cookie
 def csrf_token(request):
-    response = JsonResponse({'detail': 'CSRF cookie set'})
+    response = JsonResponse({
+        'detail': 'CSRF cookie set',
+        'csrfToken': get_token(request),
+    })
     response['Cache-Control'] = 'no-store'
     return response
 
