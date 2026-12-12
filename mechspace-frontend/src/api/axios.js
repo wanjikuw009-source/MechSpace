@@ -13,21 +13,22 @@ const api = axios.create({
   },
 });
 
-// Automatically obtain CSRF protection before changing data.
+// Automatically obtain and send the CSRF token before changing data.
 api.interceptors.request.use(async (config) => {
   const method = config.method?.toLowerCase();
 
   if (['post', 'put', 'patch', 'delete'].includes(method)) {
-    await api.get('csrf/');
+    const csrfResponse = await api.get('csrf/');
+    const csrfToken = csrfResponse.data?.csrfToken;
+
+    if (csrfToken) {
+      config.headers['X-CSRFToken'] = csrfToken;
+    }
   }
 
   return config;
 });
-
-// Login
 export async function loginUser(username, password) {
-  await api.get('csrf/');
-
   const response = await api.post('login/', {
     username,
     password,
