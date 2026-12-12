@@ -52,7 +52,7 @@ ALLOWED_HOSTS = [
     host.strip()
     for host in os.environ.get(
         'MECHSPACE_ALLOWED_HOSTS',
-        'localhost,127.0.0.1',
+        'localhost,127.0.0.1,mechspace-backend.onrender.com',
     ).split(',')
     if host.strip()
 ]
